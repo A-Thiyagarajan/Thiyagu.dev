@@ -486,6 +486,7 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
 .problem-pagination { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 14px -17px -17px; padding: 12px 17px; background: linear-gradient(105deg,#eff8f1,#f2faf5); }
 .problem-pagination select { min-height: 44px; padding: 8px 12px; color: #46566d; background: #fff; border: 1px solid #e6e5ef; border-radius: 6px; font: inherit; cursor: pointer; }
 .problem-pagination nav { display: flex; align-items: center; gap: 5px; padding: 7px 11px; background: #fff; border-radius: 9px; }
+.problem-pagination .mobile-pagination { display: none; }
 .problem-pagination nav button { width: 36px; height: 36px; display: grid; place-items: center; padding: 0; color: #44536a; background: #f4f4f5; border: 0; border-radius: 50%; font-size: 15px; cursor: pointer; }
 .problem-pagination nav button:hover:not(:disabled) { background: #e4f1e7; }
 .problem-pagination nav button.active { color: #244d34; background: #d9eedf; font-weight: 700; }
@@ -754,8 +755,11 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
   .heat-cell { width: 9px; height: 9px; }
   .manager-heading { align-items: flex-start; flex-direction: column; }
   .filter-controls { width: 100%; display:grid; grid-template-columns:1fr 1fr; }
-  .problem-pagination { align-items: stretch; flex-direction: column; margin-inline: -13px; }
-  .problem-pagination nav { justify-content: center; flex-wrap: wrap; }
+  .problem-pagination { align-items: center; flex-direction: row; justify-content: space-between; gap: 6px; margin-inline: -13px; padding: 10px 8px; }
+  .problem-pagination select { width: 120px; min-width: 0; min-height: 40px; flex: 0 1 120px; padding: 6px 8px; font-size: 13px; }
+  .problem-pagination .desktop-pagination { display: none; }
+  .problem-pagination .mobile-pagination { display: flex; flex: 0 0 auto; justify-content: center; flex-wrap: nowrap; gap: 2px; padding: 4px 6px; }
+  .problem-pagination .mobile-pagination button { width: 30px; height: 32px; }
   .filter-controls select { min-width: 0; flex: 1; padding: 7px 5px; }
   .problem-row { flex-wrap: wrap; gap: 7px; }
   .problem-main { flex-basis: calc(100% - 32px); }
