@@ -142,7 +142,11 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
 .technology-list span { font-size: 11.04px; }
 .project-actions { display: flex; flex-wrap: wrap; gap: 15px; padding-top: 11px; }
 .project-actions a { display: inline-flex; align-items: center; gap: 5px; color: #334a68; font-size: 12.42px; font-weight: 600; }
+.project-actions .project-demo-link { color:#2f7a4b; }
+.project-actions .project-source-link { color:#bd3434; }
 .project-actions a:hover { color: var(--blue); }
+.project-actions .project-demo-link:hover { color:#215c37; }
+.project-actions .project-source-link:hover { color:#922626; }
 .project-artwork { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 25px 34px; background: #edf3fa; color: #344c6a; }
 .artwork-kicker,.artwork-caption { color: #70839a; font-size: 11.04px; font-weight: 650; letter-spacing: 1.2px; }
 .sound-bars { height: 85px; display: flex; align-items: center; gap: 6px; margin: 13px 0; }
@@ -196,8 +200,8 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
 .education-card-bottom>strong { padding: 5px 11px; color: #216949; background: #e7f7ed; border: 1px solid #b7e5c8; border-radius: 999px; font-size: 12.42px; font-weight: 550; }
 .education-card:nth-child(2) .education-card-bottom>strong { color: #244b78; background: #e9f2fc; border-color: #c4d9f1; }
 .education-card:nth-child(3) .education-card-bottom>strong { color: #17635e; background: #e3f8f5; border-color: #b2e6df; }
-.education-certificate-link { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 11px; color: #1e2937; background: #fff; border: 1px solid #cbd2da; border-radius: 7px; font-family: inherit; font-size: 12.42px; font-weight: 550; white-space: nowrap; cursor: pointer; }
-.education-certificate-link:hover { background: #f6f9fa; border-color: #9caab8; }
+.education-certificate-link { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 11px; color: #6b5015; background: #fff7d6; border: 1px solid #efdc9a; border-radius: 7px; font-family: inherit; font-size: 12.42px; font-weight: 550; white-space: nowrap; cursor: pointer; }
+.education-certificate-link:hover { background: #fff0bd; border-color: #e5cf7d; }
 .education-certificate-preview { display: grid; grid-template-columns: minmax(285px,.29fr) minmax(370px,.41fr) minmax(300px,.30fr); align-items: stretch; margin-top: 22px; overflow: hidden; background: #fff; border: 1px solid #dfe4e7; border-radius: 13px; box-shadow: 0 4px 14px rgba(18,30,40,.04); }
 .mobile-preview-page-header { display:none; }
 .education-preview-details { min-width: 0; padding: 22px; border-right: 1px solid #e1e5e8; }
@@ -311,8 +315,8 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
 .resume-view-button,.resume-download-button { min-height:42px; display:inline-flex; justify-content:center; align-items:center; gap:7px; padding:8px 14px; border-radius:8px; font-size:13px; font-weight:650; cursor:pointer; text-decoration:none; white-space:nowrap; }
 .resume-view-button { flex:1; color:#fff; background:#23472d; border:1px solid #21422a; box-shadow:0 2px 4px rgba(31,75,48,.2); }
 .resume-view-button:hover { background:#1b3b25; }
-.resume-card-actions .resume-download-button { flex:1; color:#303b46; background:#fff; border:1px solid #b8c2cc; box-shadow:0 1px 2px rgba(15,23,42,.08); }
-.resume-card-actions .resume-download-button:hover { background:#f8fafc; border-color:#8996a3; }
+.resume-card-actions .resume-download-button { flex:1; color:#303b46; background:#facc15; border:1px solid #eab308; box-shadow:0 1px 2px rgba(15,23,42,.08); }
+.resume-card-actions .resume-download-button:hover { background:#eab308; border-color:#ca8a04; }
 .resume-secondary-actions { display:flex; align-items:center; justify-content:flex-end; gap:10px; color:#7c8795; font-size:12px; }
 .resume-secondary-actions>a,.resume-secondary-actions>button { display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:8px 10px; color:#303b46; background:#fff; border:1px solid #d0d7de; border-radius:8px; font:inherit; font-size:12px; text-decoration:none; cursor:pointer; }
 .resume-secondary-actions>a:first-child { border-color:transparent; background:transparent; color:#303b46; }
@@ -487,6 +491,10 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
 .problem-pagination select { min-height: 44px; padding: 8px 12px; color: #46566d; background: #fff; border: 1px solid #e6e5ef; border-radius: 6px; font: inherit; cursor: pointer; }
 .problem-pagination nav { display: flex; align-items: center; gap: 5px; padding: 7px 11px; background: #fff; border-radius: 9px; }
 .problem-pagination .mobile-pagination { display: none; }
+@media (min-width:761px) {
+  #tracker .problem-manager .problem-log-toggle { color:#285638; background:#eaf5ec; border-color:#c7dfcc; }
+  #tracker .problem-manager .problem-log-toggle:hover { color:#21472f; background:#def0e2; border-color:#b5d3bc; }
+}
 .problem-pagination nav button { width: 36px; height: 36px; display: grid; place-items: center; padding: 0; color: #44536a; background: #f4f4f5; border: 0; border-radius: 50%; font-size: 15px; cursor: pointer; }
 .problem-pagination nav button:hover:not(:disabled) { background: #e4f1e7; }
 .problem-pagination nav button.active { color: #244d34; background: #d9eedf; font-weight: 700; }
@@ -500,6 +508,10 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
 .problem-main>div { display: flex; align-items: center; gap: 7px; }
 .problem-main strong { overflow: hidden; color: #2c4058; font-size: 13.8px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
 .problem-main a { display: inline-flex; color: #70839a; }
+@media (min-width:761px) {
+  #tracker .problem-main a { color:#34744b; background:#eaf5ec; border:1px solid #c7dfcc; border-radius:5px; padding:3px; }
+  #tracker .problem-main a:hover { color:#21472f; background:#def0e2; border-color:#b5d3bc; }
+}
 .problem-main>span { display: block; margin-top: 4px; color: #77869a; font-size: 11.04px; }
 .problem-main p { margin: 5px 0 0; color: #64748b; font-size: 12.42px; }
 .difficulty-label,.completion-tag { padding: 4px 6px; border-radius: 4px; font-size: 11.04px; white-space: nowrap; }
@@ -630,6 +642,8 @@ img.brand-mark { width:40px; height:40px; display:block; flex:none; object-fit:c
   .mobile-card-toggle,.mobile-certificate-toggle,.mobile-analytics-toggle,.mobile-webkata-toggle,.mobile-repository-toggle { padding:7px 10px; color:#34553d; background:#fff; border:1px solid #cbd8ce; border-radius:7px; font:inherit; font-size:12px; font-weight:600; cursor:pointer; }
   .mobile-webkata-toggle,.mobile-analytics-toggle,.problem-log-toggle,.github-profile>a.button { color:#285638; background:#eaf5ec; border-color:#c7dfcc; }
   .mobile-webkata-toggle:hover,.mobile-analytics-toggle:hover,.problem-log-toggle:hover,.github-profile>a.button:hover { color:#21472f; background:#def0e2; border-color:#b5d3bc; }
+  .mobile-analytics-toggle { color:#285b91; background:#eaf3ff; border-color:#c8dcf5; }
+  .mobile-analytics-toggle:hover { color:#204a78; background:#dcecff; border-color:#b3cfee; }
   .education-certificate-link,.mobile-repository-toggle { color:#6b5015; background:#fff7d6; border-color:#efdc9a; }
   .education-certificate-link:hover,.mobile-repository-toggle:hover { color:#57400f; background:#fff0bd; border-color:#e5cf7d; }
   .skill-card-heading { align-items:center; }
