@@ -95,7 +95,7 @@ function About() {
     <p>I am a B.Tech Artificial Intelligence and Machine Learning student at Saveetha Engineering College with a strong interest in Artificial Intelligence, Deep Learning, Computer Vision, and Full-Stack Development.</p>
     <p>I enjoy developing practical applications that combine intelligent models with user-friendly interfaces. I have worked on projects involving medical image classification, document processing, and full-stack web applications.</p>
     <p>My goal is to keep improving my technical skills and contribute to useful software and AI solutions.</p>
-  </div><div className="about-highlights"><span><strong>8.10</strong> CGPA</span><span><strong>2022–2026</strong> B.Tech AI &amp; ML</span><span><strong>Classification</strong> First Class</span></div></div></div></div></section>;
+  </div><div className="about-highlights"><span><strong>8.15</strong> CGPA</span><span><strong>2022–2026</strong> B.Tech AI &amp; ML</span><span><strong>Classification</strong> First Class</span></div></div></div></div></section>;
 }
 
 function Skills() {
