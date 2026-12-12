@@ -7,21 +7,22 @@
   <title>Resume | Thiyagarajan A.</title>
   <style>
     * { box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; margin: 0; font-family: Inter, system-ui, sans-serif; background: #f4f6f5; }
-    .page { min-height: 100%; display: flex; flex-direction: column; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; font-family: Inter, system-ui, sans-serif; background: #f4f6f5; }
+    .page { width: 100%; height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
     .toolbar { min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 14px; background: #fff; border-bottom: 1px solid #dce3df; }
     .toolbar a { display: inline-flex; align-items: center; gap: 7px; color: #23472d; font-size: 13px; font-weight: 650; text-decoration: none; }
     .toolbar .download { padding: 8px 11px; color: #fff; background: #23472d; border-radius: 7px; }
-    .resume-image { display: block; width: min(100% - 24px, 760px); height: auto; margin: 14px auto 28px; background: #fff; border: 1px solid #e0e4e8; border-radius: 5px; box-shadow: 0 4px 16px rgba(20,30,40,.12); }
+    .resume-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 14px 0 28px; }
+    .resume-image { display: block; width: min(100% - 24px, 760px); height: auto; margin: 0 auto; background: #fff; border: 1px solid #e0e4e8; border-radius: 5px; box-shadow: 0 4px 16px rgba(20,30,40,.12); }
   </style>
 </head>
 <body>
   <main class="page">
     <header class="toolbar">
-      <a href="./#resume" aria-label="Back to the resume section">&larr; Back to Portfolio</a>
+      <a href="./#resume" aria-label="Back to the resume section" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }">&larr; Back to Portfolio</a>
       <a class="download" href="resume.pdf" download="Thiyagarajan_resume.pdf">Download PDF &darr;</a>
     </header>
-    <img class="resume-image" src="resume-pages/page-1.png" alt="Thiyagarajan A. resume" />
+    <div class="resume-scroll"><img class="resume-image" src="resume-pages/page-1.png" alt="Thiyagarajan A. resume" /></div>
   </main>
 </body>
 </html>
