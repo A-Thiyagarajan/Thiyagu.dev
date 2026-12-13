@@ -317,11 +317,12 @@ function Education() {
       Object.assign(body.style, previous);
       const root = document.documentElement;
       const previousBehavior = root.style.scrollBehavior;
-      window.history.scrollRestoration = previewScrollMode.current;
+      root.style.scrollBehavior = 'auto';
+      window.history.scrollRestoration = 'manual';
+      window.scrollTo({ top: previewScroll.current, left: 0, behavior: 'instant' });
       window.requestAnimationFrame(() => {
-        root.style.scrollBehavior = 'smooth';
-        window.scrollTo({ top: previewScroll.current, left: 0, behavior: 'smooth' });
-        window.setTimeout(() => { root.style.scrollBehavior = previousBehavior; }, 600);
+        window.history.scrollRestoration = previewScrollMode.current;
+        root.style.scrollBehavior = previousBehavior;
       });
     };
   }, [preview]);
