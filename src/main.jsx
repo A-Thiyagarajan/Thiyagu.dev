@@ -230,6 +230,25 @@ function Education() {
       setShowSemesterMarksheets(true);
     }
   }, []);
+  useEffect(() => {
+    const syncMobileHistory = (event) => {
+      const state = event.state || window.history.state || {};
+      const hash = window.location.hash;
+      const isCamuProfile = Boolean(state.mobileCamuProfile) || hash === '#camu-profile';
+      const isSemesterPage = Boolean(state.mobileSemesterMarksheets) || hash === '#semester-marksheets';
+      const keepPreview = Boolean(state.mobileCredentialPreview || state.mobileSemesterMarksheets || state.mobileCamuProfile) || hash === '#education-certificate-preview' || isSemesterPage || isCamuProfile;
+      setStudentInfoOpen(isCamuProfile);
+      setShowSemesterMarksheets(isSemesterPage);
+      if (keepPreview) previewHistory.current = Boolean(state.mobileCredentialPreview);
+      else { previewHistory.current = false; setPreview(null); }
+    };
+    window.addEventListener('popstate', syncMobileHistory);
+    window.addEventListener('hashchange', syncMobileHistory);
+    return () => {
+      window.removeEventListener('popstate', syncMobileHistory);
+      window.removeEventListener('hashchange', syncMobileHistory);
+    };
+  }, []);
   const semesterImageUrl = (semester) => assetUrl(`/semester-marksheets/sem%20${semester}.jpg`);
   const semesterVerificationUrls = [
     'https://certificates.saveetha.ac.in/docs/SECA00035289G',
@@ -294,16 +313,7 @@ function Education() {
     body.style.top = `-${previewScroll.current}px`;
     body.style.width = '100%';
     body.style.overflow = 'hidden';
-    const handlePopState = (event) => {
-      setStudentInfoOpen(Boolean(event.state?.mobileCamuProfile));
-      setShowSemesterMarksheets(Boolean(event.state?.mobileSemesterMarksheets) || window.location.hash === '#semester-marksheets');
-      const keepEducationPreview = event.state?.mobileCredentialPreview || event.state?.mobileSemesterMarksheets || event.state?.mobileCamuProfile || window.location.hash === '#semester-marksheets';
-      if (keepEducationPreview) previewHistory.current = Boolean(event.state?.mobileCredentialPreview);
-      else { previewHistory.current = false; setPreview(null); }
-    };
-    window.addEventListener('popstate', handlePopState);
     return () => {
-      window.removeEventListener('popstate', handlePopState);
       Object.assign(body.style, previous);
       const root = document.documentElement;
       const previousBehavior = root.style.scrollBehavior;
