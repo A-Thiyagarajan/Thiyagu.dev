@@ -72,13 +72,19 @@
 ];
 
 export const certificates = [
+  ['Full Stack Development.png', 'Full Stack Development', 'https://www.zenclass.in/certificateDownload/eYmoaGbNjgO64Op6'],
+  ['Python Programming Course.png', 'Python Programming: Beginner to Advanced', 'https://www.guvi.in/certificate?id=2503g181JU617p37wz'],
+  ['EF SET English Certificate _ C2 Proficient.png', 'EF SET English - C2 Proficient', 'https://cert.efset.org/6XkRUB'],
+  ['Service Desk Operations.jpg', 'Service Desk Operations', 'https://www.edubridgeindia.com/certificate-detail?enrollment_number=EBEON03261290588'],
+  ['UX Design for Web Developers.jpg', 'UX Design for Web Developers', 'https://verify.onwingspan.com/?utm_source='],
   ['Advanced Js.png', 'Advanced JavaScript', 'https://www.zenclass.in/certificateDownload/YUyY6CwMyFCwtJyw?download=true'],
   ['Basics of Python.jpg', 'Basics of Python', 'https://verify.onwingspan.com/?utm_source='],
+  ['C++ Programming.jpg', 'C++ Programming'],
   ['Cloud Computing.jpg', 'Cloud Computing', 'https://archive.nptel.ac.in/content/noc/NOC24/SEM1/Ecertificates/106/noc24-cs17/Course/NPTEL24CS17S45350729730421593.pdf'],
+  ['Cloud computing T.A.L.O.S 2.0.jpg', 'Cloud Computing - T.A.L.O.S 2.0'],
   ['Database.png', 'Database', 'https://www.zenclass.in/certificateDownload/GP6wB6G6XrLQOur7?download=true'],
   ['DataSceience for beginers.jpg', 'Data Science for Beginners'],
-  ['EF SET English Certificate _ C2 Proficient.png', 'EF SET English - C2 Proficient', 'https://cert.efset.org/6XkRUB'],
-  ['Full Stack Development.png', 'Full Stack Development', 'https://www.zenclass.in/certificateDownload/eYmoaGbNjgO64Op6?download=true'],
+  ['Graphic design.jpg', 'Graphic Design'],
   ['html-css-tailwind-css.png', 'HTML, CSS and Tailwind CSS', 'https://www.zenclass.in/certificateDownload/hbNqnsdX9v0ew7r8?download=true'],
   ['Inplant Certificate.jpg', 'Inplant Training'],
   ['Introduction to Deep Learning.jpg', 'Introduction to Deep Learning', 'https://verify.onwingspan.com/?utm_source='],
@@ -87,10 +93,7 @@ export const certificates = [
   ['mobile app dev.png', 'Mobile Application Development', 'https://www.arjunvision.com/certificate.php?cert_id=AVST-0000205'],
   ['Node.js.png', 'Node.js', 'https://www.zenclass.in/certificateDownload/R3ZjMv8jz2TqN3VB?download=true'],
   ['Practical OpenCV 3 Image Processing.jpg', 'Practical OpenCV Image Processing', 'https://verify.onwingspan.com/?utm_source='],
-  ['Python Programming Course.png', 'Python Programming: Beginner to Advanced', 'https://www.guvi.in/certificate?id=2503g181JU617p37wz'],
   ['ReactJs.png', 'React.js', 'https://www.zenclass.in/certificateDownload/4kuNn17mRw7o1RMQ?download=true'],
-  ['Service Desk Operations.jpg', 'Service Desk Operations', 'https://www.edubridgeindia.com/certificate-detail?enrollment_number=EBEON03261290588'],
-  ['UX Design for Web Developers.jpg', 'UX Design for Web Developers', 'https://verify.onwingspan.com/?utm_source='],
 ].map(([file, title, url]) => ({ file, title, url }));
 
 export const experiences = [
