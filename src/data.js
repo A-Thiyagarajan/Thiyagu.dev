@@ -1,4 +1,4 @@
-﻿export const projects = [
+export const projects = [
   {
     title: 'ShopStack E-Commerce Website',
     type: 'Full Stack / E-Commerce',
@@ -100,6 +100,48 @@
     technologies: ['React.js', 'Tailwind CSS', 'JavaScript', 'Recharts', 'LocalStorage'],
     demo: 'https://a-thiyagarajan.github.io/SMART-LEAVE-PLANNER',
     source: 'https://github.com/A-Thiyagarajan/SMART-LEAVE-PLANNER',
+  },
+  {
+    title: 'Slotify',
+    type: 'Web Application / Education & Student Utility',
+    image: '/projects/Slotify.png',
+    description: 'A smart timetable generator that helps students create and manage academic schedules while avoiding timetable conflicts.',
+    details: [
+      'Automated timetable generation with optimized scheduling',
+      'Subject, faculty, classroom, and time-slot management',
+      'Conflict detection and timetable customization',
+    ],
+    technologies: ['React.js', 'Tailwind CSS', 'JavaScript', 'HTML5', 'CSS3'],
+    demo: 'https://a-thiyagarajan.github.io/Slotify',
+    source: 'https://github.com/A-Thiyagarajan/Slotify',
+  },
+  {
+    title: 'ATSCheck',
+    type: 'Web Application / AI & Career Development',
+    image: '/projects/ATSCheck.png',
+    description: 'An AI-powered resume analyzer that evaluates resumes, identifies skill gaps, and improves ATS compatibility.',
+    details: [
+      'AI-powered resume analysis and ATS score calculation',
+      'Job description matching and keyword gap detection',
+      'Resume improvement suggestions and detailed analysis reports',
+    ],
+    technologies: ['React.js', 'Tailwind CSS', 'JavaScript', 'Python', 'AI/NLP'],
+    demo: 'https://atsresumecheck.netlify.app',
+    source: 'https://github.com/A-Thiyagarajan/ATSCheck',
+  },
+  {
+    title: 'PDFMaster',
+    type: 'Web Application / File Management',
+    image: '/projects/PDFMaster.png',
+    description: 'An all-in-one PDF toolkit for converting, editing, organizing, and managing documents.',
+    details: [
+      'Merge, split, compress, and organize PDF documents',
+      'Convert between document and image formats',
+      'Secure document processing with an easy-to-use interface',
+    ],
+    technologies: ['React.js', 'Tailwind CSS', 'JavaScript', 'Node.js', 'Python', 'PDF Libraries'],
+    demo: 'https://a-thiyagarajan.github.io/PDFMaster',
+    source: 'https://github.com/A-Thiyagarajan/PDFMaster',
   },
 ];
 
