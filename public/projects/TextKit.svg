@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#EEF2FF"/>
+  <circle cx="1035" cy="116" r="220" fill="#DDE4FF"/>
+  <circle cx="152" cy="632" r="245" fill="#DFE6FF"/>
+  <rect x="138" y="104" width="924" height="466" rx="25" fill="white"/>
+  <rect x="138" y="104" width="924" height="76" rx="25" fill="#283A78"/>
+  <path d="M138 155h924v25H138z" fill="#283A78"/>
+  <rect x="176" y="127" width="35" height="35" rx="10" fill="#AEBEFF"/>
+  <path d="M185 138h17m-17 7h17m-17 7h11" stroke="#283A78" stroke-width="3" stroke-linecap="round"/>
+  <text x="226" y="153" fill="white" font-family="Arial,sans-serif" font-size="25" font-weight="700">TextKit</text>
+  <rect x="847" y="128" width="170" height="30" rx="15" fill="#3D5192"/>
+  <circle cx="870" cy="143" r="6" fill="#B7C7FF"/>
+  <rect x="888" y="138" width="104" height="10" rx="5" fill="#D4DCFF"/>
+  <text x="183" y="229" fill="#202E5E" font-family="Arial,sans-serif" font-size="25" font-weight="700">Your text workspace</text>
+  <text x="183" y="257" fill="#737D9B" font-family="Arial,sans-serif" font-size="15">Write, refine, and understand every word.</text>
+  <rect x="183" y="286" width="574" height="245" rx="14" fill="#FAFBFF" stroke="#E2E6F4" stroke-width="2"/>
+  <rect x="203" y="304" width="534" height="47" rx="9" fill="#F0F3FC"/>
+  <text x="222" y="334" fill="#3D4D83" font-family="Arial,sans-serif" font-size="16" font-weight="700">Aa</text>
+  <path d="M267 316v22m-8-16h16m-16 10h13" stroke="#566797" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M306 318h22m-22 8h22m-22 8h14" stroke="#566797" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="354" y="315" width="72" height="27" rx="7" fill="#DDE5FF"/>
+  <text x="367" y="334" fill="#40558F" font-family="Arial,sans-serif" font-size="12" font-weight="600">Clean text</text>
+  <rect x="439" y="315" width="79" height="27" rx="7" fill="#DDE5FF"/>
+  <text x="453" y="334" fill="#40558F" font-family="Arial,sans-serif" font-size="12" font-weight="600">Analyze</text>
+  <text x="211" y="388" fill="#26345F" font-family="Arial,sans-serif" font-size="18" font-weight="700">Make every word count.</text>
+  <rect x="211" y="408" width="408" height="9" rx="4.5" fill="#D8DEEF"/>
+  <rect x="211" y="430" width="475" height="9" rx="4.5" fill="#D8DEEF"/>
+  <rect x="211" y="452" width="445" height="9" rx="4.5" fill="#D8DEEF"/>
+  <rect x="211" y="474" width="342" height="9" rx="4.5" fill="#D8DEEF"/>
+  <rect x="211" y="499" width="89" height="21" rx="10.5" fill="#E6EAFE"/>
+  <text x="227" y="514" fill="#4B5F9C" font-family="Arial,sans-serif" font-size="11" font-weight="600">EDITABLE</text>
+  <rect x="779" y="286" width="244" height="245" rx="14" fill="#F7F8FE"/>
+  <text x="803" y="321" fill="#26345F" font-family="Arial,sans-serif" font-size="18" font-weight="700">Text insights</text>
+  <text x="803" y="361" fill="#737D9B" font-family="Arial,sans-serif" font-size="14">Words</text>
+  <text x="974" y="361" fill="#26345F" font-family="Arial,sans-serif" font-size="16" font-weight="700">248</text>
+  <path d="M803 376h196" stroke="#E3E6F2" stroke-width="2"/>
+  <text x="803" y="406" fill="#737D9B" font-family="Arial,sans-serif" font-size="14">Characters</text>
+  <text x="955" y="406" fill="#26345F" font-family="Arial,sans-serif" font-size="16" font-weight="700">1,426</text>
+  <path d="M803 421h196" stroke="#E3E6F2" stroke-width="2"/>
+  <text x="803" y="451" fill="#737D9B" font-family="Arial,sans-serif" font-size="14">Reading time</text>
+  <text x="948" y="451" fill="#26345F" font-family="Arial,sans-serif" font-size="16" font-weight="700">2 min</text>
+  <rect x="803" y="477" width="196" height="34" rx="9" fill="#E7EBFF"/>
+  <text x="832" y="499" fill="#40558F" font-family="Arial,sans-serif" font-size="13" font-weight="600">Explore text tools</text>
+</svg>

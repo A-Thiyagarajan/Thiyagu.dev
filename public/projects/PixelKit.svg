@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#F2ECFF"/>
+  <circle cx="1055" cy="110" r="215" fill="#E3D8FF"/>
+  <circle cx="132" cy="630" r="250" fill="#E7DEFF"/>
+  <rect x="139" y="104" width="922" height="466" rx="25" fill="#211A36"/>
+  <rect x="139" y="104" width="922" height="76" rx="25" fill="#30264B"/>
+  <path d="M139 155h922v25H139z" fill="#30264B"/>
+  <rect x="175" y="127" width="35" height="35" rx="10" fill="#D0B8FF"/>
+  <path d="M184 151v-16l8 7 8-7v16" stroke="#443466" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="226" y="153" fill="white" font-family="Arial,sans-serif" font-size="25" font-weight="700">PixelKit</text>
+  <rect x="844" y="128" width="174" height="30" rx="15" fill="#44365F"/>
+  <circle cx="868" cy="143" r="6" fill="#CDB4FF"/>
+  <rect x="886" y="138" width="108" height="10" rx="5" fill="#D9CCF6"/>
+  <rect x="158" y="197" width="61" height="354" rx="12" fill="#302745"/>
+  <rect x="172" y="216" width="33" height="33" rx="9" fill="#B59AE8"/>
+  <path d="M180 240v-15l8 7 8-7v15" stroke="#302745" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="172" y="266" width="33" height="33" rx="9" fill="#44365F"/>
+  <path d="M180 283h17m-13-5-5 5 5 5m9-10 5 5-5 5" stroke="#D4C5F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="172" y="316" width="33" height="33" rx="9" fill="#44365F"/>
+  <path d="M180 324h17v17h-17zM180 337l5-5 4 4 3-3 5 5" stroke="#D4C5F5" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="239" y="197" width="547" height="354" rx="14" fill="#191528"/>
+  <rect x="260" y="216" width="505" height="316" rx="10" fill="#DDD1F7"/>
+  <path d="M260 425 373 313l88 84 89-106 215 241H260z" fill="#9374C7"/>
+  <path d="m260 464 153-105 92 77 103-84 157 180H260z" fill="#614C94"/>
+  <circle cx="654" cy="286" r="31" fill="#F5D99A"/>
+  <rect x="812" y="197" width="230" height="354" rx="14" fill="#302745"/>
+  <text x="835" y="231" fill="white" font-family="Arial,sans-serif" font-size="17" font-weight="700">Adjustments</text>
+  <text x="835" y="270" fill="#C9BEDC" font-family="Arial,sans-serif" font-size="13">Brightness</text>
+  <path d="M837 288h178" stroke="#514266" stroke-width="6" stroke-linecap="round"/>
+  <path d="M837 288h105" stroke="#B99BEA" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="942" cy="288" r="8" fill="#E6D8FF"/>
+  <text x="835" y="328" fill="#C9BEDC" font-family="Arial,sans-serif" font-size="13">Contrast</text>
+  <path d="M837 346h178" stroke="#514266" stroke-width="6" stroke-linecap="round"/>
+  <path d="M837 346h127" stroke="#B99BEA" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="964" cy="346" r="8" fill="#E6D8FF"/>
+  <text x="835" y="386" fill="#C9BEDC" font-family="Arial,sans-serif" font-size="13">Saturation</text>
+  <path d="M837 404h178" stroke="#514266" stroke-width="6" stroke-linecap="round"/>
+  <path d="M837 404h78" stroke="#B99BEA" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="915" cy="404" r="8" fill="#E6D8FF"/>
+  <rect x="835" y="438" width="182" height="43" rx="10" fill="#B99BEA"/>
+  <text x="873" y="465" fill="#302745" font-family="Arial,sans-serif" font-size="14" font-weight="700">Export image</text>
+  <text x="835" y="516" fill="#A99CBD" font-family="Arial,sans-serif" font-size="12">PNG  ·  JPG  ·  WEBP</text>
+</svg>
